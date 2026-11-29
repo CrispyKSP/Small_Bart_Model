@@ -1,0 +1,9 @@
+# Large text files
+Data/Input.txt
+Data/Output.txt
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
