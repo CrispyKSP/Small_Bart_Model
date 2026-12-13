@@ -1,6 +1,8 @@
 # Large text files
 Data/Input.txt
 Data/Output.txt
+bart_runs
+bart_runs_v2
 
 # Python cache
 __pycache__/
